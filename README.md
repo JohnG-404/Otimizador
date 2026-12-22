@@ -30,6 +30,7 @@
 - [Telas](#telas)
 - [Requisitos](#requisitos)
 - [Instalação](#instalação)
+- [Conferir o instalador (SHA-256)](#conferir-o-instalador-sha-256)
 - [Atualização automática](#atualização-automática)
 - [Segurança e reversibilidade](#segurança-e-reversibilidade)
 - [Conexões com a internet](#conexões-com-a-internet)
@@ -152,6 +153,27 @@ Depois de instalado, você não precisa baixar de novo.
 - A troca acontece sozinha quando a janela está fechada e nenhum jogo está aberto. Se você estiver usando, ele avisa na bandeja e a versão nova entra na próxima abertura (ou em **Configurações > Reabrir agora**).
 - A versão anterior fica guardada como `Otimizador.anterior.exe`.
 - Depois de atualizar, o Painel mostra o que mudou. A lista completa fica em **Configurações > O que mudou em cada versão**.
+
+## Conferir o instalador (SHA-256)
+
+O instalador ainda não tem certificado de assinatura comercial. Para saber se o arquivo que você baixou é igual ao publicado aqui, compare o SHA-256 antes de abrir:
+
+1. Abra o PowerShell e rode (troque o caminho se você salvou em outra pasta):
+
+   ```powershell
+   Get-FileHash "$env:USERPROFILE\Downloads\Otimizador-Setup.exe" -Algorithm SHA256
+   ```
+
+2. Abra a [página da versão mais recente](https://github.com/JohnG-404/Otimizador/releases/latest) e, em **Assets**, veja o código `sha256:` ao lado do `Otimizador-Setup.exe`.
+3. Os dois códigos têm de ser iguais. Letras maiúsculas ou minúsculas não fazem diferença. Se forem diferentes, não abra o arquivo: baixe de novo por esta página.
+
+SHA-256 do `Otimizador-Setup.exe` da versão **6.14.1**:
+
+```text
+63870d63af2f2208c9b933edaf8d30b9c798438d012ceb013f61724c38d0bae2
+```
+
+Cada versão tem um código diferente. Para as outras, vale o que aparece na página da versão.
 
 ## Segurança e reversibilidade
 
