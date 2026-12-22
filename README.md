@@ -36,7 +36,8 @@
 - [Conexões com a internet](#conexões-com-a-internet)
 - [Desinstalar](#desinstalar)
 - [Perguntas frequentes](#perguntas-frequentes)
-- [Novidades da versão 6.6](#novidades-da-versão-66)
+- [Relatar um problema](#relatar-um-problema)
+- [Novidades da versão 6.14](#novidades-da-versão-614)
 
 ## O que é
 
@@ -69,20 +70,27 @@ Você escolhe entre dois modos:
 - **Modo jogo automático:** ao abrir um jogo da sua lista, troca para o plano Turbo, define prioridade e núcleos e pausa apps de fundo (OneDrive, launchers, Teams). Quando o jogo fecha, tudo volta.
 - **Overlay em jogo:** FPS, 1% low, gráfico de frametime, CPU, GPU, temperatura e RAM, sem injetar nada no jogo.
 - **Partidas medidas:** FPS médio, 1% low e 0,1% low de cada partida, comparando com a anterior.
-- **Perfil por jogo:** vibração digital, saída de áudio e placa de vídeo mais forte só enquanto o jogo está aberto.
+- **Perfil por jogo:** vibração digital, saída de áudio, resolução e limite de FPS só enquanto o jogo está aberto, e a placa de vídeo mais forte para cada jogo.
+- **Recomendado para este PC:** Qualidade gráfica, Equilibrado, Máximo FPS ou Competitivo, montados pelo seu hardware, com o que mudar no menu do jogo.
+- **Resolução nos jogos:** troca ao abrir o jogo e volta ao fechar, inclusive acima da nativa quando o driver permite.
+- **Detector de gargalo:** mostra se o processador ou a memória seguraram a placa de vídeo na partida.
+- **Várias lojas:** encontra jogos da Steam, Epic, Riot, Xbox / Microsoft Store, EA, Ubisoft, GOG, Battle.net, Rockstar e Amazon.
+- **Cópia dos saves** dos jogos.
 - Equilíbrio de processos e economia automática quando você não está usando o PC. Em notebook, o Turbo só liga na tomada.
 
 ### 🖥️ Vídeo e monitores
 - Confere cada monitor: resolução e taxa no máximo, cor em faixa completa, conexão e taxa variável.
 - Brilho, contraste e temperatura de cor pelo próprio monitor (DDC/CI).
-- **NVIDIA:** baixa latência, G-SYNC, filtragem anisotrópica, otimização de threads e outros ajustes do driver, com aviso de driver desatualizado.
+- **NVIDIA:** configurações 3D globais (baixa latência, V-Sync, G-SYNC, filtragem, cache de shaders e outras), DSR/DLDSR e aviso de driver desatualizado.
+- **AMD:** Radeon Anti-Lag, FreeSync, nitidez, filtragem anisotrópica, limite de FPS e cor RGB completa.
+- **Intel:** baixa latência, filtragem anisotrópica, limite de FPS, cor em faixa completa e Endurance Gaming em notebook.
 - **Presets para este PC:** Competitivo, Equilibrado e Qualidade, montados a partir do seu monitor e da sua placa.
-- Reconhece placas **NVIDIA, AMD e Intel**. Os ajustes de driver de AMD e Intel chegam nas próximas versões.
+- Só aparecem os ajustes que o driver diz que a sua placa aceita.
 
 ### 🧹 Sistema
 - **Limpeza com prévia:** temporários, Lixeira, Windows Update, cache de shaders, navegadores, Steam, Epic e Discord. Pode rodar sozinha todo dia ou toda semana.
 - **Inicialização:** mostra o que abre com o Windows e quanto pesa, e desativa sem apagar nada.
-- **Programas:** cerca de 160 apps para instalar pelo winget, incluindo componentes para jogos (Visual C++, DirectX, .NET).
+- **Programas:** cerca de 160 apps para instalar pelo winget, incluindo componentes para jogos (Visual C++, DirectX, .NET), e atualização dos programas instalados, um por um.
 - **Espaço em disco:** tamanho de cada pasta e os maiores arquivos.
 - **Depois de formatar:** um roteiro com o que configurar num Windows novo.
 
@@ -98,6 +106,8 @@ Você escolhe entre dois modos:
 - Exportar e importar tudo (configurações, jogos, partidas e perfis) num único arquivo.
 
 ## Telas
+
+> As capturas são de uma versão anterior: o menu e algumas telas mudaram desde então.
 
 <table>
   <tr>
@@ -143,16 +153,6 @@ Instalação sem perguntas (para quem configura vários PCs):
 ```powershell
 Otimizador-Setup.exe /SILENT
 ```
-
-## Atualização automática
-
-Depois de instalado, você não precisa baixar de novo.
-
-- O Otimizador procura uma versão nova **ao abrir e a cada 3 horas**, enquanto está aberto ou na bandeja, sempre na [página de Releases deste repositório](https://github.com/JohnG-404/Otimizador/releases).
-- Toda atualização é **assinada digitalmente**. O app confere a assinatura e o hash SHA-256 do arquivo e **recusa** qualquer versão que não bata.
-- A troca acontece sozinha quando a janela está fechada e nenhum jogo está aberto. Se você estiver usando, ele avisa na bandeja e a versão nova entra na próxima abertura (ou em **Configurações > Reabrir agora**).
-- A versão anterior fica guardada como `Otimizador.anterior.exe`.
-- Depois de atualizar, o Painel mostra o que mudou. A lista completa fica em **Configurações > O que mudou em cada versão**.
 
 ## Conferir o instalador (SHA-256)
 
@@ -257,7 +257,7 @@ Cada jogo tem as próprias regras, então não dá para garantir o que o anti-ch
 <details>
 <summary><b>Tenho placa AMD ou Intel. Funciona?</b></summary>
 
-Sim. Todo o resto do app vale para qualquer placa, e a tela Vídeo já reconhece AMD e Intel. Os ajustes específicos do driver dessas marcas chegam nas próximas versões.
+Sim. A tela Vídeo tem ajustes próprios para AMD (com o AMD Software: Adrenalin instalado) e para Intel (Arc e integradas da 12ª geração em diante). Só aparece o que o driver diz que a sua placa aceita. DSR/DLDSR e as configurações 3D globais são só da NVIDIA.
 </details>
 
 <details>
@@ -269,17 +269,32 @@ Sim. Na bateria, o modo jogo não liga o plano Turbo (a não ser que você peça
 <details>
 <summary><b>Encontrei um problema. Como aviso?</b></summary>
 
-Abra uma [issue](https://github.com/JohnG-404/Otimizador/issues) contando o que aconteceu, a versão do app (em Configurações) e a do Windows. Se for sobre vídeo, anexe o relatório da tela Vídeo.
+Veja [Relatar um problema](#relatar-um-problema).
 </details>
 
-## Novidades da versão 6.6
+## Relatar um problema
 
-- A tela Vídeo reconhece **NVIDIA, AMD e Intel** pelo código do fabricante e mostra uma seção para cada placa ligada a um monitor.
-- **Placa mais forte por jogo:** em PCs com duas placas, cada jogo da lista pode rodar sempre na mais forte.
-- **Relatório de vídeo:** salva placas, drivers, monitores e ajustes lidos num arquivo para tirar dúvidas.
-- Base pronta para os ajustes de driver de AMD e Intel nas próximas versões.
+[Abra uma issue](https://github.com/JohnG-404/Otimizador/issues/new?template=problema.yml) e preencha o modelo: o que aconteceu, a versão do app (em Configurações) e a do Windows.
 
-O histórico completo fica no app, em **Configurações > O que mudou em cada versão**, e nas [notas de cada Release](https://github.com/JohnG-404/Otimizador/releases).
+> **As issues são públicas.** Antes de enviar, tire dos textos, relatórios e capturas o seu nome, e-mail, nome de usuário do Windows (ele aparece em caminhos como `C:\Users\...`), senhas e números de série.
+
+Se for sobre vídeo, o botão **Salvar relatório** da tela Vídeo ajuda. Leia o arquivo antes de anexar: ele lista placas, drivers, monitores e os ajustes, inclusive os de cada jogo.
+
+## Novidades da versão 6.14
+
+**6.14.1**
+
+- **Jogos que o driver NVIDIA não conhece** ganham um perfil próprio, para o limite de FPS e o modo de desempenho máximo da placa valerem neles. Desfazer apaga o perfil quando ele fica vazio.
+- **Preparar e jogar** lembra de escolher a resolução e o FPS máximo no menu do jogo quando é o próprio jogo que guarda isso.
+
+**6.14.0**
+
+- **Configurações 3D globais da NVIDIA** na tela Vídeo, com desfazer, volta ao padrão do driver e volta a como estava antes do Otimizador.
+- **DSR e DLDSR** em modo manual, pelo Painel NVIDIA, ou automático. O automático reinicia o driver e desfaz sozinho se a imagem não voltar.
+- **Conferência do DSR** ao abrir, a cada 6 horas e depois de atualizar o driver.
+- **Correção:** "Voltar" na pergunta "Manter esta configuração?" desfaz a resolução e a cor de verdade.
+
+As versões anteriores estão no [CHANGELOG.md](CHANGELOG.md). A lista também fica no app, em **Configurações > O que mudou em cada versão**.
 
 ---
 
