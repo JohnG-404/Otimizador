@@ -38,6 +38,7 @@
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Relatar um problema](#relatar-um-problema)
 - [Novidades da versão 6.14](#novidades-da-versão-614)
+- [Termos de uso](#termos-de-uso)
 
 ## O que é
 
@@ -295,6 +296,10 @@ Se for sobre vídeo, o botão **Salvar relatório** da tela Vídeo ajuda. Leia o
 - **Correção:** "Voltar" na pergunta "Manter esta configuração?" desfaz a resolução e a cor de verdade.
 
 As versões anteriores estão no [CHANGELOG.md](CHANGELOG.md). A lista também fica no app, em **Configurações > O que mudou em cada versão**.
+
+## Termos de uso
+
+O Otimizador é gratuito para uso pessoal e em empresas, sem garantia. Não é permitido vender, modificar ou redistribuir o aplicativo: para indicar a alguém, envie o link desta página. Leia os [termos completos](TERMOS-DE-USO.md).
 
 ---
 
