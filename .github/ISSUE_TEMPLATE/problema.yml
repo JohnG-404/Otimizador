@@ -1,0 +1,73 @@
+name: Relatar um problema
+description: Algo no Otimizador não funcionou como deveria
+title: "[Problema] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Esta página é pública.** Não envie dados pessoais: nome, e-mail, nome de usuário do Windows (aparece em caminhos como `C:\Users\...`), senhas, chaves ou números de série. Confira também as capturas de tela e os relatórios antes de anexar.
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu?
+      description: Conte o que você esperava e o que apareceu no lugar. Se houve mensagem de erro, copie o texto.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir o problema
+      placeholder: |
+        1. Abri a tela...
+        2. Cliquei em...
+        3. Apareceu...
+    validations:
+      required: true
+  - type: input
+    id: versao-app
+    attributes:
+      label: Versão do Otimizador
+      description: Está em Configurações, no app.
+      placeholder: "6.15.0"
+    validations:
+      required: true
+  - type: input
+    id: versao-windows
+    attributes:
+      label: Versão do Windows
+      description: Aperte Windows + R, digite winver e copie a versão e a compilação.
+      placeholder: "Windows 11 24H2, compilação 26100"
+    validations:
+      required: true
+  - type: input
+    id: placa
+    attributes:
+      label: Placa de vídeo e driver
+      description: Só se o problema for em jogos ou na tela Vídeo.
+    validations:
+      required: false
+  - type: dropdown
+    id: desfazer
+    attributes:
+      label: Desfazer no Histórico resolveu?
+      options:
+        - Não tentei
+        - Resolveu
+        - Não resolveu
+        - Não se aplica
+    validations:
+      required: true
+  - type: textarea
+    id: anexos
+    attributes:
+      label: Capturas ou relatório
+      description: Opcional. Leia o arquivo antes e apague o que for pessoal.
+    validations:
+      required: false
+  - type: checkboxes
+    id: conferencia
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Conferi que não há dados pessoais no texto nem nos anexos.
+          required: true

@@ -1,0 +1,105 @@
+# Histórico de versões
+
+O que mudou em cada versão publicada do Otimizador, da mais nova para a mais antiga. Os instaladores estão na [página de Releases](https://github.com/JohnG-404/Otimizador/releases).
+
+## [6.15.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.15.0) (23/12/2026)
+
+- Seu PC em 3D na tela Hardware: cada peça mostra temperatura, uso e o que pede atenção, e muda de cor ao passar do limite que você definiu.
+- Emblemas de rank em 3D no Painel, um para cada nota de D a S.
+- Partidas medidas com gráfico interativo: valor embaixo do mouse, zoom, atalho para a pior travadinha e outra partida do mesmo jogo por cima.
+- Latência e gargalo (opcional, desligado de fábrica): tempo da placa e do processador em cada quadro e atraso do clique até a tela, medidos pelo PresentMon da Intel só durante a partida.
+- A troca de versão do DLSS vale também para FSR 3.1 ou mais novo e XeSS, dentro da mesma geração, com a assinatura conferida e a original guardada.
+- Oito ajustes novos: "Finalizar tarefa" na barra de tarefas, menu clássico do botão direito, Explorador abrindo em Este Computador, menu Iniciar sem recomendações, Configurações sem propaganda do Microsoft 365, serviço de IA só quando precisar, programas da inicialização sem espera e notebook suspenso sem rede.
+- Temperatura do processador (opcional, desligada de fábrica): lida pelo PawnIO, um driver que você instala pelo site oficial. A leitura para enquanto um jogo da lista está aberto.
+- Capas dos jogos da Steam na lista de jogos, lidas do próprio PC.
+- Correção: com a janela aberta e parada, o app gastava processador com animações que nem apareciam.
+- Correção: um serviço que você desativou não volta para Manual quando um ajuste pede só para ele não abrir sozinho.
+- Correção: nas listas de escolher, o leitor de tela agora diz a posição de cada item.
+- Base do app atualizada para o .NET 10.
+
+## [6.14.1](https://github.com/JohnG-404/Otimizador/releases/tag/v6.14.1) (13/12/2026)
+
+- Jogo que o driver NVIDIA ainda não conhece ganha um perfil próprio, para o limite de FPS e o modo de desempenho máximo da placa valerem. Desfazer apaga o perfil quando ele fica vazio.
+- Preparar e jogar lembra de escolher a resolução no menu do jogo, quando é o jogo que guarda a dele, e de deixar o FPS máximo do jogo acima do limite do driver.
+
+## [6.14.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.14.0) (12/12/2026)
+
+- Configurações 3D globais da NVIDIA na tela Vídeo: baixa latência, energia, V-Sync, limite de FPS, cache de shaders, filtragem, G-SYNC e mais. Dá para desfazer cada mudança, voltar ao padrão do driver ou voltar a como estava antes do Otimizador.
+- DSR e DLDSR em modo manual (abre o Painel NVIDIA e confere as resoluções) e automático (reinicia o driver e desfaz sozinho se a imagem não voltar).
+- Conferência do DSR ao abrir, a cada 6 horas e depois de atualizar o driver NVIDIA.
+- Correção: "Voltar" na pergunta "Manter esta configuração?" da resolução e da cor agora desfaz de verdade.
+
+## [6.13.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.13.0) (12/12/2026)
+
+- Resolução nos jogos: cada jogo abre na resolução escolhida, inclusive acima da nativa com DSR, DLDSR ou VSR, e a tela volta ao fechar.
+- Tela cheia exclusiva: a resolução é gravada no arquivo de LoL, VALORANT, CS2, Fortnite, PUBG, Apex, Dota 2, Rocket League, Overwatch e Rainbow Six, com cópia do original.
+- Atalho "Jogar X" na área de trabalho e conferência da resolução depois que o jogo abre.
+- "Por que está lento?" no Painel: mede por uns segundos e diz o que pesa agora.
+- Aviso quando o carregador do notebook sai durante o jogo.
+- Painel do jogo em três partes, com ícones, jogados por último no topo e prévia das resoluções.
+- Mais segurança: a resolução do jogo não fica gravada se o PC desligar no meio, e uma configuração danificada volta à cópia anterior.
+
+## [6.12.1](https://github.com/JohnG-404/Otimizador/releases/tag/v6.12.1) (11/12/2026)
+
+- Correção: as caixas de seleção voltam a abrir com o clique do mouse.
+- "Recomendado para este PC" em cada jogo: Qualidade gráfica, Equilibrado, Máximo FPS e Competitivo, com o que mudar no menu do jogo.
+
+## [6.12.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.12.0) (11/12/2026)
+
+- Jogos da Riot, Xbox / Microsoft Store, EA, Ubisoft, GOG, Battle.net, Rockstar e Amazon aparecem sozinhos, além da Steam e da Epic.
+- PCs com duas placas de vídeo: temperatura e uso seguem a placa do jogo. O limite de energia por temperatura funciona também na AMD.
+- Gasto de luz com AMD e Intel (estimado quando o driver não informa) e bandeira da conta.
+- Atualização dos programas instalados, um por um, pulando os que estão abertos.
+- Comparação das partidas antes e depois de trocar o driver.
+- O que mudou no PC, saúde da bateria e relatório de saúde.
+- Gravações de jogo: quanto ocupam, com opção de mover ou mandar para a Lixeira.
+- Abrir aos poucos: programas da inicialização abrem de 1 a 3 minutos depois do Windows.
+- Tamanho do texto, alto contraste, tema claro, menos animação e Narrador.
+- Correções na atualização automática e em ajustes que não valiam no Windows atual.
+
+## [6.11.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.11.0) (10/12/2026)
+
+- Detector de gargalo: diz se o processador ou a memória seguraram a placa de vídeo.
+- Por que o PC travou ou reiniciou, e quanto as partidas gastam de luz.
+- Limite de energia da placa pela temperatura e backups das configurações NVIDIA.
+- Verificar os arquivos do jogo pela loja e ver programas que não são abertos há meses.
+- Arquivos repetidos, aviso de memória que só cresce e desligar o PC quando o download terminar.
+- Placa de rede: diagnóstico, economia de energia e moderação de interrupções, com desfazer.
+- Pausar o Windows Update por 1 dia.
+- Saves mais seguros ao restaurar, e troca do DLSS só com arquivo assinado pela NVIDIA.
+- Saiu a prioridade no agendador multimídia, que não dá ganho medido. Quem aplicou ainda pode desfazer no Histórico.
+
+## [6.10.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.10.0) (10/12/2026)
+
+- Cópia dos saves dos jogos e opção de usar só o monitor principal durante o jogo.
+- Tarefas agendadas e serviços na tela Inicialização, e limpeza de drivers antigos.
+- Causa das travadinhas nas partidas medidas e limite de energia da placa de vídeo.
+- Uso da internet por programa, com aviso de download durante o jogo.
+- Por que o PC acordou ou não dorme, e troca da versão do DLSS por jogo.
+- Pontos de restauração no Histórico, janelinha de monitoramento e lembrete de reiniciar.
+- Diálogos de confirmação novos e outros refinos visuais.
+
+## [6.9.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.9.0) (04/12/2026)
+
+- Em janela pequena, a página inteira rola junto, com uma faixa fixa com o título e o botão principal.
+- Cartões do topo abrem e fecham.
+- Limpeza: clique em qualquer lugar da linha para marcar, com uma barra fixa mostrando quanto vai sair.
+
+## [6.8.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.8.0) (04/12/2026)
+
+- Resolução acima da nativa por DSR/DLDSR (NVIDIA) e VSR (AMD), resolução por jogo e resoluções personalizadas na NVIDIA.
+- Limpeza: o que ocupa o AppData, novos itens de cache e escolha do tamanho do cache de shaders da NVIDIA.
+
+## [6.7.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.7.0) (04/12/2026)
+
+- Ajustes do driver AMD: Radeon Anti-Lag, FreeSync, cor RGB completa, nitidez, filtragem anisotrópica e limite de FPS com FreeSync.
+- Ajustes do driver Intel: baixa latência, cor em faixa completa, filtragem anisotrópica, limite de FPS e Endurance Gaming em notebook.
+- Presets de vídeo com os ajustes de AMD e Intel.
+- Temperatura e uso de placas AMD e Intel no overlay, no Painel, nos alertas e no teste de desempenho.
+
+## [6.6.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.6.0) (03/12/2026)
+
+- A tela Vídeo reconhece NVIDIA, AMD e Intel pelo código do fabricante e mostra uma seção para cada placa ligada a um monitor.
+- Placa mais forte por jogo: em PCs com duas placas, cada jogo da lista pode rodar sempre na mais forte.
+- Relatório de vídeo: salva placas, drivers, monitores e ajustes lidos num arquivo para tirar dúvidas.
+- Base pronta para os ajustes de driver de AMD e Intel.
