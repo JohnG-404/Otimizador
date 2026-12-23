@@ -37,7 +37,7 @@
 - [Desinstalar](#desinstalar)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Relatar um problema](#relatar-um-problema)
-- [Novidades da versão 6.14](#novidades-da-versão-614)
+- [Novidades da versão 6.15](#novidades-da-versão-615)
 - [Termos de uso](#termos-de-uso)
 
 ## O que é
@@ -58,10 +58,16 @@ Você escolhe entre dois modos:
 ### ⚡ Boost com um clique
 - Aplica de uma vez os ajustes **Básicos** e **Recomendados** do modo escolhido.
 - **Simulação antes de aplicar:** mostra ajuste por ajuste o que muda, o que já está certo, o que pede reinício e o que não tem desfazer.
+- **Rank do PC:** a nota vira um emblema, de D a S, e mostra o que falta para subir.
 - **Relatório do antes e depois:** nota do PC, memória, processos, serviços, inicialização, espaço em disco e até o FPS médio das suas partidas.
 
-### 🛠️ Mais de 90 ajustes explicados
+<p align="center">
+  <img src="docs/imagens/ranks.png" alt="Os cinco emblemas de rank do Otimizador: D, C, B, A e S" width="560">
+</p>
+
+### 🛠️ Mais de 100 ajustes explicados
 - Privacidade e IA: telemetria, ID de publicidade, Copilot, Recall e busca na web do menu Iniciar.
+- Barra de tarefas e Explorador: "Finalizar tarefa" no botão direito, abrir em Este Computador e, no Windows 11, menu de contexto clássico.
 - Desempenho: efeitos visuais, apps e navegadores sem rodar em segundo plano, hibernação, entrega de atualizações sem P2P.
 - Debloat em dois níveis (Essencial e Recomendado), um app por vez, com reinstalação pela Microsoft Store.
 - Atualizações do Windows, recursos antigos (SMB 1.0, PowerShell 2.0), DNS criptografado e reparo com SFC e DISM.
@@ -70,11 +76,12 @@ Você escolhe entre dois modos:
 ### 🎮 Jogos
 - **Modo jogo automático:** ao abrir um jogo da sua lista, troca para o plano Turbo, define prioridade e núcleos e pausa apps de fundo (OneDrive, launchers, Teams). Quando o jogo fecha, tudo volta.
 - **Overlay em jogo:** FPS, 1% low, gráfico de frametime, CPU, GPU, temperatura e RAM, sem injetar nada no jogo.
-- **Partidas medidas:** FPS médio, 1% low e 0,1% low de cada partida, comparando com a anterior.
+- **Partidas medidas:** FPS médio, 1% low, 0,1% low e gráfico interativo de cada partida, comparando com outra do mesmo jogo. Se quiser, mede também a latência.
 - **Perfil por jogo:** vibração digital, saída de áudio, resolução e limite de FPS só enquanto o jogo está aberto, e a placa de vídeo mais forte para cada jogo.
 - **Recomendado para este PC:** Qualidade gráfica, Equilibrado, Máximo FPS ou Competitivo, montados pelo seu hardware, com o que mudar no menu do jogo.
 - **Resolução nos jogos:** troca ao abrir o jogo e volta ao fechar, inclusive acima da nativa quando o driver permite.
 - **Detector de gargalo:** mostra se o processador ou a memória seguraram a placa de vídeo na partida.
+- **DLSS, FSR e XeSS:** troca a versão usada por um jogo por outra mais nova que já está no seu PC, com a assinatura conferida e a original guardada para voltar. Jogos com anti-cheat ficam de fora.
 - **Várias lojas:** encontra jogos da Steam, Epic, Riot, Xbox / Microsoft Store, EA, Ubisoft, GOG, Battle.net, Rockstar e Amazon.
 - **Cópia dos saves** dos jogos.
 - Equilíbrio de processos e economia automática quando você não está usando o PC. Em notebook, o Turbo só liga na tomada.
@@ -97,7 +104,8 @@ Você escolhe entre dois modos:
 
 ### 🌐 Rede, hardware e testes
 - Ping ao vivo, **teste de DNS** com recomendação só quando o ganho é real e **teste de bufferbloat** com nota de A+ a D.
-- Temperaturas de placa de vídeo, discos e placa-mãe, com alerta na bandeja, e saúde dos discos.
+- **Seu PC em 3D:** o desenho mostra as suas peças, com a cor de cada uma conforme a temperatura e os alertas.
+- Temperaturas de placa de vídeo, discos e placa-mãe (e do processador, se você quiser), com alerta na bandeja, e saúde dos discos.
 - Teste da taxa de polling do mouse e de ghosting do monitor.
 
 ### 🔒 No dia a dia
@@ -108,26 +116,31 @@ Você escolhe entre dois modos:
 
 ## Telas
 
-> As capturas são de uma versão anterior: o menu e algumas telas mudaram desde então.
+<p align="center">
+  <img src="docs/imagens/hardware.png" alt="Tela Hardware com o PC desenhado em 3D e a lista de peças com temperatura, uso e situação de cada uma" width="820"><br>
+  <b>Hardware</b>: gire o PC em 3D e clique numa peça para ver temperatura, uso e alertas
+</p>
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/imagens/ajustes.png" alt="Tela Ajustes com a lista de ajustes, o risco de cada um e o que muda no sistema"></td>
     <td width="50%"><img src="docs/imagens/jogos.png" alt="Tela Jogos com modo jogo automático, overlay e equilíbrio de processos"></td>
-    <td width="50%"><img src="docs/imagens/video.png" alt="Tela Vídeo com os monitores conferidos e ajustes de brilho, contraste e vibração digital"></td>
   </tr>
   <tr>
+    <td align="center"><b>Ajustes</b>: o risco, o desfazer e o que muda no sistema</td>
     <td align="center"><b>Jogos</b>: modo jogo automático, overlay e processos</td>
-    <td align="center"><b>Vídeo</b>: monitores, DDC/CI e ajustes da NVIDIA</td>
   </tr>
   <tr>
+    <td width="50%"><img src="docs/imagens/video.png" alt="Tela Vídeo com brilho, contraste, resolução e vibração digital do monitor"></td>
     <td width="50%"><img src="docs/imagens/testes.png" alt="Tela Testes com taxa de polling do mouse e ghosting do monitor"></td>
-    <td width="50%"><img src="docs/imagens/painel.png" alt="Painel no Modo para Jogos"></td>
   </tr>
   <tr>
+    <td align="center"><b>Vídeo</b>: monitor, resolução e vibração digital</td>
     <td align="center"><b>Testes</b>: polling do mouse e ghosting do monitor</td>
-    <td align="center"><b>Painel</b>: nota do PC e uso ao vivo</td>
   </tr>
 </table>
+
+<sub>Capturas da versão 6.15.0. O que aparece muda conforme o seu PC.</sub>
 
 ## Requisitos
 
@@ -168,10 +181,10 @@ O instalador ainda não tem certificado de assinatura comercial. Para saber se o
 2. Abra a [página da versão mais recente](https://github.com/JohnG-404/Otimizador/releases/latest) e, em **Assets**, veja o código `sha256:` ao lado do `Otimizador-Setup.exe`.
 3. Os dois códigos têm de ser iguais. Letras maiúsculas ou minúsculas não fazem diferença. Se forem diferentes, não abra o arquivo: baixe de novo por esta página.
 
-SHA-256 do `Otimizador-Setup.exe` da versão **6.14.1**:
+SHA-256 do `Otimizador-Setup.exe` da versão **6.15.0**:
 
 ```text
-63870d63af2f2208c9b933edaf8d30b9c798438d012ceb013f61724c38d0bae2
+79fed11c142b36a80e5e2d09e7e7e9a48f84325113505c1ce83ff845ed0900db
 ```
 
 Cada versão tem um código diferente. Para as outras, vale o que aparece na página da versão.
@@ -202,7 +215,7 @@ O Otimizador foi feito para você poder voltar atrás no que ele muda. O que nã
 | **Mudanças temporárias voltam sozinhas** | O que o modo jogo muda volta quando o jogo fecha, e também na próxima abertura se o app tiver fechado no meio. |
 | **Comandos limitados** | Os comandos dos ajustes só podem chamar cinco ferramentas do próprio Windows: `dism`, `powercfg`, `sfc`, `cleanmgr` e `pnputil`. Outras funções do app usam mais ferramentas, como o PowerShell e o winget. |
 
-O app não instala drivers por conta própria. No caso do driver da NVIDIA, ele só avisa e abre a página oficial.
+O app não instala drivers por conta própria. No caso do driver da NVIDIA, ele só avisa e abre a página oficial. O mesmo vale para o PawnIO, usado só para ler a temperatura do processador: quem baixa e instala é você.
 
 ## Conexões com a internet
 
@@ -256,6 +269,14 @@ Cada jogo tem as próprias regras, então não dá para garantir o que o anti-ch
 </details>
 
 <details>
+<summary><b>Por que a temperatura do processador vem desligada?</b></summary>
+
+O Windows não entrega essa leitura sem um driver extra. O Otimizador usa o [PawnIO](https://pawnio.eu/), que você baixa e instala pelo site oficial, na versão 2.2.0 ou mais nova. Sem ele, o resto do app funciona igual.
+
+**Se você joga online, leia antes:** jogos com anti-cheat podem recusar esse driver e não abrir. O Otimizador para de ler enquanto um jogo da sua lista está aberto, mas o driver continua instalado até você remover em **Aplicativos instalados**. Na dúvida, não instale.
+</details>
+
+<details>
 <summary><b>Tenho placa AMD ou Intel. Funciona?</b></summary>
 
 Sim. A tela Vídeo tem ajustes próprios para AMD (com o AMD Software: Adrenalin instalado) e para Intel (Arc e integradas da 12ª geração em diante). Só aparece o que o driver diz que a sua placa aceita. DSR/DLDSR e as configurações 3D globais são só da NVIDIA.
@@ -281,19 +302,16 @@ Veja [Relatar um problema](#relatar-um-problema).
 
 Se for sobre vídeo, o botão **Salvar relatório** da tela Vídeo ajuda. Leia o arquivo antes de anexar: ele lista placas, drivers, monitores e os ajustes, inclusive os de cada jogo.
 
-## Novidades da versão 6.14
+## Novidades da versão 6.15
 
-**6.14.1**
-
-- **Jogos que o driver NVIDIA não conhece** ganham um perfil próprio, para o limite de FPS e o modo de desempenho máximo da placa valerem neles. Desfazer apaga o perfil quando ele fica vazio.
-- **Preparar e jogar** lembra de escolher a resolução e o FPS máximo no menu do jogo quando é o próprio jogo que guarda isso.
-
-**6.14.0**
-
-- **Configurações 3D globais da NVIDIA** na tela Vídeo, com desfazer, volta ao padrão do driver e volta a como estava antes do Otimizador.
-- **DSR e DLDSR** em modo manual, pelo Painel NVIDIA, ou automático. O automático reinicia o driver e desfaz sozinho se a imagem não voltar.
-- **Conferência do DSR** ao abrir, a cada 6 horas e depois de atualizar o driver.
-- **Correção:** "Voltar" na pergunta "Manter esta configuração?" desfaz a resolução e a cor de verdade.
+- **Seu PC em 3D** na tela Hardware: cada peça mostra temperatura, uso e o que pede atenção, e muda de cor ao passar do limite que você definiu.
+- **Emblemas de rank em 3D** no Painel, de D a S.
+- **Partidas medidas com gráfico interativo:** valor embaixo do mouse, zoom, atalho para a pior travadinha e outra partida do mesmo jogo por cima.
+- **Latência e gargalo** por quadro, opcional e desligado de fábrica, medidos só durante a partida.
+- **FSR 3.1 ou mais novo e XeSS** na troca de versão que já existia para o DLSS.
+- **Oito ajustes novos** para barra de tarefas, Explorador, menu Iniciar, Configurações, IA, inicialização e suspensão do notebook.
+- **Temperatura do processador**, opcional e desligada de fábrica. Precisa de um driver que você instala: veja [as perguntas frequentes](#perguntas-frequentes).
+- **Correções:** menos uso de processador com a janela parada, serviços desativados que continuam desativados e listas mais claras no leitor de tela.
 
 As versões anteriores estão no [CHANGELOG.md](CHANGELOG.md). A lista também fica no app, em **Configurações > O que mudou em cada versão**.
 

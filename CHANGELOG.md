@@ -2,6 +2,21 @@
 
 O que mudou em cada versão publicada do Otimizador, da mais nova para a mais antiga. Os instaladores estão na [página de Releases](https://github.com/JohnG-404/Otimizador/releases).
 
+## [6.15.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.15.0) (23/12/2026)
+
+- Seu PC em 3D na tela Hardware: cada peça mostra temperatura, uso e o que pede atenção, e muda de cor ao passar do limite que você definiu.
+- Emblemas de rank em 3D no Painel, um para cada nota de D a S.
+- Partidas medidas com gráfico interativo: valor embaixo do mouse, zoom, atalho para a pior travadinha e outra partida do mesmo jogo por cima.
+- Latência e gargalo (opcional, desligado de fábrica): tempo da placa e do processador em cada quadro e atraso do clique até a tela, medidos pelo PresentMon da Intel só durante a partida.
+- A troca de versão do DLSS vale também para FSR 3.1 ou mais novo e XeSS, dentro da mesma geração, com a assinatura conferida e a original guardada.
+- Oito ajustes novos: "Finalizar tarefa" na barra de tarefas, menu clássico do botão direito, Explorador abrindo em Este Computador, menu Iniciar sem recomendações, Configurações sem propaganda do Microsoft 365, serviço de IA só quando precisar, programas da inicialização sem espera e notebook suspenso sem rede.
+- Temperatura do processador (opcional, desligada de fábrica): lida pelo PawnIO, um driver que você instala pelo site oficial. A leitura para enquanto um jogo da lista está aberto.
+- Capas dos jogos da Steam na lista de jogos, lidas do próprio PC.
+- Correção: com a janela aberta e parada, o app gastava processador com animações que nem apareciam.
+- Correção: um serviço que você desativou não volta para Manual quando um ajuste pede só para ele não abrir sozinho.
+- Correção: nas listas de escolher, o leitor de tela agora diz a posição de cada item.
+- Base do app atualizada para o .NET 10.
+
 ## [6.14.1](https://github.com/JohnG-404/Otimizador/releases/tag/v6.14.1) (13/12/2026)
 
 - Jogo que o driver NVIDIA ainda não conhece ganha um perfil próprio, para o limite de FPS e o modo de desempenho máximo da placa valerem. Desfazer apaga o perfil quando ele fica vazio.
