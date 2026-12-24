@@ -38,7 +38,7 @@
 - [Desinstalar](#desinstalar)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Relatar um problema](#relatar-um-problema)
-- [Novidades da versão 6.18](#novidades-da-versão-618)
+- [Novidades da versão 6.19](#novidades-da-versão-619)
 - [Termos de uso](#termos-de-uso)
 
 ## O que é
@@ -76,6 +76,7 @@ Você escolhe entre dois modos:
 
 ### 🎮 Jogos
 - **Modo jogo automático:** ao abrir um jogo da sua lista, troca para o plano Turbo, define prioridade e núcleos e pausa apps de fundo (OneDrive, launchers, Teams). Quando o jogo fecha, tudo volta.
+- **Preparar e jogar:** deixa tudo pronto e abre o jogo com a permissão comum do Windows, sem passar a ele o administrador do Otimizador.
 - **Overlay em jogo:** FPS, 1% low, gráfico de frametime, CPU, GPU, temperatura, RAM e, se você quiser, a temperatura do disco, sem injetar nada no jogo.
 - **Partidas medidas:** FPS médio, 1% low, 0,1% low e gráfico interativo de cada partida, comparando com outra do mesmo jogo. Se quiser, mede também a latência.
 - **Perfil por jogo:** vibração digital, saída de áudio, resolução e limite de FPS só enquanto o jogo está aberto, e a placa de vídeo mais forte para cada jogo.
@@ -219,10 +220,10 @@ O instalador ainda não tem certificado de assinatura comercial. Para saber se o
 2. Abra a [página da versão mais recente](https://github.com/JohnG-404/Otimizador/releases/latest) e, em **Assets**, veja o código `sha256:` ao lado do `Otimizador-Setup.exe`.
 3. Os dois códigos têm de ser iguais. Letras maiúsculas ou minúsculas não fazem diferença. Se forem diferentes, não abra o arquivo: baixe de novo por esta página.
 
-SHA-256 do `Otimizador-Setup.exe` da versão **6.18.0**:
+SHA-256 do `Otimizador-Setup.exe` da versão **6.19.0**:
 
 ```text
-ceea429dde8b8061ee65742425cd864dd2c5891c509246f08f23eb3d38b0d99c
+fc4b7eede38c2d947d9d98fd78f5fd63566a143a842f45bf1d4f82c221d9453f
 ```
 
 Cada versão tem um código diferente. Para as outras, vale o que aparece na página da versão.
@@ -248,6 +249,7 @@ O Otimizador foi feito para você poder voltar atrás no que ele muda. O que nã
 | **Ponto de restauração** | Todo lote (como o Boost) tenta criar um ponto de restauração antes. Se o Windows não criar, o app para, mostra o motivo e só continua se você escolher **Aplicar mesmo assim**. |
 | **Cópia do registro** | Antes de cada lote, salva um arquivo `.reg` com os valores de antes em `%LocalAppData%\Otimizador\copias-registro`. Dois cliques voltam esses valores, mesmo sem o app. Serviços, tarefas, apps e plano de energia voltam pelo Histórico. Ficam guardadas as 10 últimas cópias. |
 | **Histórico com desfazer** | Tela Histórico com tudo o que foi feito. Desfaça um item ou tudo de uma vez. |
+| **Dados protegidos** | A lista de jogos e o histórico ficam numa pasta em `%ProgramData%` que só administradores alteram, para outro programa comum não mudar o que o app abre ou desfaz. |
 | **Confere e volta sozinho** | Aplica uma ação por vez e confere o resultado. Se algo falhar, desfaz o que já tinha aplicado daquele ajuste. |
 | **Selo "Sem desfazer"** | O pouco que não tem volta (como apagar arquivos da limpeza, o Windows.old ou drivers antigos) é marcado e pede confirmação. |
 | **Mudanças temporárias voltam sozinhas** | O que o modo jogo muda volta quando o jogo fecha, e também na próxima abertura se o app tiver fechado no meio. |
@@ -276,7 +278,7 @@ O relatório de vídeo (botão **Salvar relatório**) fica só no seu PC, em `Do
 
 Vá em **Configurações do Windows > Aplicativos > Aplicativos instalados > Otimizador > Desinstalar**. Antes de remover, o app oferece **desfazer todos os ajustes** que aplicou. Se algum não voltar, ele avisa. Arquivos apagados na Limpeza e itens marcados com "Sem desfazer" não voltam.
 
-Suas configurações, o histórico e os logs continuam em `%LocalAppData%\Otimizador`. Se não quiser guardar, apague essa pasta depois de desinstalar.
+Suas configurações e os logs continuam em `%LocalAppData%\Otimizador`, e o histórico e a lista de jogos numa pasta `Otimizador-dados-...` em `%ProgramData%`. Se não quiser guardar, apague as duas depois de desinstalar (a segunda pede administrador).
 
 ## Perguntas frequentes
 
@@ -340,7 +342,14 @@ Veja [Relatar um problema](#relatar-um-problema).
 
 Se for sobre vídeo, o botão **Salvar relatório** da tela Vídeo ajuda. Leia o arquivo antes de anexar: ele lista placas, drivers, monitores e os ajustes, inclusive os de cada jogo.
 
-## Novidades da versão 6.18
+## Novidades da versão 6.19
+
+- **Jogos sem administrador:** o "Preparar e jogar" abre o jogo com a permissão comum, como se você clicasse nele no Windows.
+- **Histórico e jogos protegidos:** os dois ficam numa pasta que outros programas comuns não conseguem alterar. O que você já tinha é copiado na primeira abertura.
+- **LauncherAPP:** nunca é pausado durante o jogo nem atualizado pelo winget, porque ele se atualiza sozinho.
+- **Linha de comando:** aplicar um perfil também instala os programas dele, e `--abrir Formatacao` começa em Depois de formatar.
+
+Se você vem da 6.17, a 6.18 trouxe também:
 
 - **Wallpapers que acompanham a playlist:** o tema segue as playlists do Wallpaper Engine e o monitor que você escolher, usa duas cores da imagem e troca com uma passagem suave.
 - **Saúde dos discos e da memória:** temperatura, horas ligado, quanto já foi gravado e avisos lidos direto do disco, e os detalhes de cada pente de memória.
