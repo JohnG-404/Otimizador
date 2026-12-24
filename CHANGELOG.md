@@ -2,6 +2,22 @@
 
 O que mudou em cada versão publicada do Otimizador, da mais nova para a mais antiga. Os instaladores estão na [página de Releases](https://github.com/JohnG-404/Otimizador/releases).
 
+## [6.17.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.17.0) (24/12/2026)
+
+- Abertura mais rápida: o app monta só a tela que aparece e lê o sistema depois da janela. No PC de teste, 1,75 segundo contra 4,38 da 6.16, sem administrador e sem a bandeja. Cada aba é montada na primeira visita.
+- Quinze temas novos, 24 no total: Placa-mãe, Órbita, Aurora, Magma, Masmorra, Mangá, Cerejeira, Cordel, Calçadão, Toca-fitas, Breu, Dracula, Nord, Catppuccin e Gruvbox. A galeria agora é separada em grupos.
+- Wallpapers do Wallpaper Engine viram temas do app: a imagem fica atrás das telas e as cores saem dela.
+- O tema pode acompanhar o wallpaper da área de trabalho e, nos wallpapers de vídeo, ter movimento (desligado de fábrica).
+
+## [6.16.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.16.0) (23/12/2026)
+
+- Aba Personalizar com nove temas: Cockpit (o visual de sempre), Neon, Pista, Trilha, Abissal, Terminal, Fliperama, Grafite e Prancheta, na versão escura e na clara.
+- Editor de temas: cores, cantos, letra dos títulos, textura, cenário e brilho. A mudança vale na hora e vai para uma cópia sua.
+- Temas seus podem ser duplicados, exportados e importados, e entram no backup do app.
+- O contraste do texto é conferido e corrigido sozinho.
+- Painel reorganizado, com as novidades resumidas e o gráfico ao vivo logo abaixo dos medidores.
+- Correção: três ícones apareciam como letras em Vídeo, Limpeza e Resultados.
+
 ## [6.15.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.15.0) (23/12/2026)
 
 - Seu PC em 3D na tela Hardware: cada peça mostra temperatura, uso e o que pede atenção, e muda de cor ao passar do limite que você definiu.

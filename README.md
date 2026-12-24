@@ -27,6 +27,7 @@
 
 - [O que é](#o-que-é)
 - [Recursos](#recursos)
+- [Temas e wallpapers](#temas-e-wallpapers)
 - [Telas](#telas)
 - [Requisitos](#requisitos)
 - [Instalação](#instalação)
@@ -37,7 +38,7 @@
 - [Desinstalar](#desinstalar)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Relatar um problema](#relatar-um-problema)
-- [Novidades da versão 6.15](#novidades-da-versão-615)
+- [Novidades da versão 6.17](#novidades-da-versão-617)
 - [Termos de uso](#termos-de-uso)
 
 ## O que é
@@ -111,8 +112,43 @@ Você escolhe entre dois modos:
 ### 🔒 No dia a dia
 - Fica na bandeja gastando pouca memória e confere a cada 6 horas se o Windows Update desfez algum ajuste, avisando ou reaplicando, como você preferir.
 - Resumo da semana: espaço liberado, ajustes desfeitos pelo Windows, temperatura máxima e partidas jogadas.
-- Busca de telas e ajustes com **Ctrl+K**, atalhos de teclado, tema claro e escuro.
+- Busca de telas e ajustes com **Ctrl+K**, atalhos de teclado e [24 temas](#temas-e-wallpapers), em versão escura e clara.
 - Exportar e importar tudo (configurações, jogos, partidas e perfis) num único arquivo.
+
+## Temas e wallpapers
+
+A aba **Personalizar** muda o visual do app inteiro na hora. São 24 temas prontos, todos com versão escura e clara.
+
+<p align="center">
+  <img src="docs/imagens/temas.png" alt="O Painel do Otimizador em nove temas: Neon, Calçadão claro, Aurora, Cordel claro, Magma, Cerejeira, Órbita, Masmorra e Terminal" width="820"><br>
+  <sub>Neon, Calçadão (claro) e Aurora · Cordel (claro), Magma e Cerejeira · Órbita, Masmorra e Terminal</sub>
+</p>
+
+- **Com cenário:** Cockpit (o visual de sempre), Neon, Pista, Trilha, Abissal, Terminal, Fliperama, Prancheta, Placa-mãe, Órbita, Aurora, Magma, Masmorra, Mangá, Cerejeira, Cordel, Calçadão e Toca-fitas.
+- **Discretos:** Grafite, Breu, Dracula, Nord, Catppuccin e Gruvbox.
+- **Monte o seu:** mude cores, cantos, letra, cenário, textura e brilho. O tema original fica como está e a mudança vai para uma cópia sua, que pode ser duplicada, exportada e importada.
+- **Texto legível:** o app confere o contraste e corrige sozinho a cor que deixaria o texto difícil de ler.
+
+### Seus wallpapers do Wallpaper Engine
+
+Se você tem o [Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine/) instalado pela Steam, os seus wallpapers podem virar temas do app: a imagem fica atrás das telas e as cores do app saem dela.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/imagens/wallpapers.png" alt="Aba Personalizar com a lista de wallpapers e o app nas cores de uma aurora sobre um lago"></td>
+    <td width="50%"><img src="docs/imagens/wallpaper-painel.png" alt="Painel do Otimizador com um pôr do sol na serra ao fundo e as cores tiradas da imagem"></td>
+  </tr>
+  <tr>
+    <td align="center">Escolha um wallpaper na lista</td>
+    <td align="center">O app inteiro usa a imagem e as cores dela</td>
+  </tr>
+</table>
+
+<sub>Os wallpapers destas imagens são exemplos feitos para esta página. Eles não vêm com o app.</sub>
+
+- Você escolhe o quanto a imagem aparece e o desfoque, e o tema pode acompanhar o wallpaper da área de trabalho.
+- Cenas aparecem paradas, sem partículas nem efeitos. Vídeos podem ter movimento, desligado de fábrica porque usa mais placa de vídeo e memória. Cenas em 3D e os outros tipos usam só a miniatura, com menos definição.
+- O app só lê os arquivos que já estão no seu PC e não muda nada no Wallpaper Engine. O tema exportado leva o nome e o número do wallpaper, nunca a imagem.
 
 ## Telas
 
@@ -140,7 +176,7 @@ Você escolhe entre dois modos:
   </tr>
 </table>
 
-<sub>Capturas da versão 6.15.0. O que aparece muda conforme o seu PC.</sub>
+<sub>Capturas da versão 6.17.0. O que aparece muda conforme o seu PC.</sub>
 
 ## Requisitos
 
@@ -181,10 +217,10 @@ O instalador ainda não tem certificado de assinatura comercial. Para saber se o
 2. Abra a [página da versão mais recente](https://github.com/JohnG-404/Otimizador/releases/latest) e, em **Assets**, veja o código `sha256:` ao lado do `Otimizador-Setup.exe`.
 3. Os dois códigos têm de ser iguais. Letras maiúsculas ou minúsculas não fazem diferença. Se forem diferentes, não abra o arquivo: baixe de novo por esta página.
 
-SHA-256 do `Otimizador-Setup.exe` da versão **6.15.0**:
+SHA-256 do `Otimizador-Setup.exe` da versão **6.17.0**:
 
 ```text
-79fed11c142b36a80e5e2d09e7e7e9a48f84325113505c1ce83ff845ed0900db
+8302542d534addaf7c24c3aa1a595af9363bf12b6cb613e346cf21d4c0c8dd16
 ```
 
 Cada versão tem um código diferente. Para as outras, vale o que aparece na página da versão.
@@ -302,16 +338,13 @@ Veja [Relatar um problema](#relatar-um-problema).
 
 Se for sobre vídeo, o botão **Salvar relatório** da tela Vídeo ajuda. Leia o arquivo antes de anexar: ele lista placas, drivers, monitores e os ajustes, inclusive os de cada jogo.
 
-## Novidades da versão 6.15
+## Novidades da versão 6.17
 
-- **Seu PC em 3D** na tela Hardware: cada peça mostra temperatura, uso e o que pede atenção, e muda de cor ao passar do limite que você definiu.
-- **Emblemas de rank em 3D** no Painel, de D a S.
-- **Partidas medidas com gráfico interativo:** valor embaixo do mouse, zoom, atalho para a pior travadinha e outra partida do mesmo jogo por cima.
-- **Latência e gargalo** por quadro, opcional e desligado de fábrica, medidos só durante a partida.
-- **FSR 3.1 ou mais novo e XeSS** na troca de versão que já existia para o DLSS.
-- **Oito ajustes novos** para barra de tarefas, Explorador, menu Iniciar, Configurações, IA, inicialização e suspensão do notebook.
-- **Temperatura do processador**, opcional e desligada de fábrica. Precisa de um driver que você instala: veja [as perguntas frequentes](#perguntas-frequentes).
-- **Correções:** menos uso de processador com a janela parada, serviços desativados que continuam desativados e listas mais claras no leitor de tela.
+- **Abertura mais rápida:** no PC de teste, a janela apareceu em 1,75 segundo, contra 4,38 da 6.16 (medido sem administrador e sem a bandeja; no seu PC o tempo pode ser outro). Cada aba é montada na primeira visita, então essa primeira vez leva um instante a mais.
+- **Quinze temas novos**, 24 no total, separados em grupos na aba Personalizar.
+- **Seus wallpapers do Wallpaper Engine viram temas**, com a imagem atrás das telas e as cores tiradas dela.
+
+Se você vem da 6.15, a 6.16 trouxe também a aba **Personalizar**, com os nove primeiros temas e o editor, e um **Painel reorganizado**.
 
 As versões anteriores estão no [CHANGELOG.md](CHANGELOG.md). A lista também fica no app, em **Configurações > O que mudou em cada versão**.
 
