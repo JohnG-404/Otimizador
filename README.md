@@ -38,7 +38,7 @@
 - [Desinstalar](#desinstalar)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Relatar um problema](#relatar-um-problema)
-- [Novidades da versão 6.17](#novidades-da-versão-617)
+- [Novidades da versão 6.18](#novidades-da-versão-618)
 - [Termos de uso](#termos-de-uso)
 
 ## O que é
@@ -76,7 +76,7 @@ Você escolhe entre dois modos:
 
 ### 🎮 Jogos
 - **Modo jogo automático:** ao abrir um jogo da sua lista, troca para o plano Turbo, define prioridade e núcleos e pausa apps de fundo (OneDrive, launchers, Teams). Quando o jogo fecha, tudo volta.
-- **Overlay em jogo:** FPS, 1% low, gráfico de frametime, CPU, GPU, temperatura e RAM, sem injetar nada no jogo.
+- **Overlay em jogo:** FPS, 1% low, gráfico de frametime, CPU, GPU, temperatura, RAM e, se você quiser, a temperatura do disco, sem injetar nada no jogo.
 - **Partidas medidas:** FPS médio, 1% low, 0,1% low e gráfico interativo de cada partida, comparando com outra do mesmo jogo. Se quiser, mede também a latência.
 - **Perfil por jogo:** vibração digital, saída de áudio, resolução e limite de FPS só enquanto o jogo está aberto, e a placa de vídeo mais forte para cada jogo.
 - **Recomendado para este PC:** Qualidade gráfica, Equilibrado, Máximo FPS ou Competitivo, montados pelo seu hardware, com o que mudar no menu do jogo.
@@ -106,7 +106,8 @@ Você escolhe entre dois modos:
 ### 🌐 Rede, hardware e testes
 - Ping ao vivo, **teste de DNS** com recomendação só quando o ganho é real e **teste de bufferbloat** com nota de A+ a D.
 - **Seu PC em 3D:** o desenho mostra as suas peças, com a cor de cada uma conforme a temperatura e os alertas.
-- Temperaturas de placa de vídeo, discos e placa-mãe (e do processador, se você quiser), com alerta na bandeja, e saúde dos discos.
+- Temperaturas de placa de vídeo, discos e placa-mãe (e do processador, se você quiser), com alerta na bandeja.
+- **Saúde dos discos:** horas ligado, desgaste, quanto já foi gravado e avisos do próprio disco, conforme o que cada um informa. Memória com latência da etiqueta, tensão e encaixes livres.
 - Teste da taxa de polling do mouse e de ghosting do monitor.
 
 ### 🔒 No dia a dia
@@ -146,7 +147,8 @@ Se você tem o [Wallpaper Engine](https://store.steampowered.com/app/431960/Wall
 
 <sub>Os wallpapers destas imagens são exemplos feitos para esta página. Eles não vêm com o app.</sub>
 
-- Você escolhe o quanto a imagem aparece e o desfoque, e o tema pode acompanhar o wallpaper da área de trabalho.
+- Você escolhe o quanto a imagem aparece e o desfoque, e o tema pode acompanhar o wallpaper da área de trabalho, inclusive as playlists e o monitor que você escolher.
+- O tema usa duas cores da imagem, fica claro ou escuro conforme ela e troca com uma passagem suave.
 - Cenas aparecem paradas, sem partículas nem efeitos. Vídeos podem ter movimento, desligado de fábrica porque usa mais placa de vídeo e memória. Cenas em 3D e os outros tipos usam só a miniatura, com menos definição.
 - O app só lê os arquivos que já estão no seu PC e não muda nada no Wallpaper Engine. O tema exportado leva o nome e o número do wallpaper, nunca a imagem.
 
@@ -217,10 +219,10 @@ O instalador ainda não tem certificado de assinatura comercial. Para saber se o
 2. Abra a [página da versão mais recente](https://github.com/JohnG-404/Otimizador/releases/latest) e, em **Assets**, veja o código `sha256:` ao lado do `Otimizador-Setup.exe`.
 3. Os dois códigos têm de ser iguais. Letras maiúsculas ou minúsculas não fazem diferença. Se forem diferentes, não abra o arquivo: baixe de novo por esta página.
 
-SHA-256 do `Otimizador-Setup.exe` da versão **6.17.0**:
+SHA-256 do `Otimizador-Setup.exe` da versão **6.18.0**:
 
 ```text
-8302542d534addaf7c24c3aa1a595af9363bf12b6cb613e346cf21d4c0c8dd16
+ceea429dde8b8061ee65742425cd864dd2c5891c509246f08f23eb3d38b0d99c
 ```
 
 Cada versão tem um código diferente. Para as outras, vale o que aparece na página da versão.
@@ -338,7 +340,14 @@ Veja [Relatar um problema](#relatar-um-problema).
 
 Se for sobre vídeo, o botão **Salvar relatório** da tela Vídeo ajuda. Leia o arquivo antes de anexar: ele lista placas, drivers, monitores e os ajustes, inclusive os de cada jogo.
 
-## Novidades da versão 6.17
+## Novidades da versão 6.18
+
+- **Wallpapers que acompanham a playlist:** o tema segue as playlists do Wallpaper Engine e o monitor que você escolher, usa duas cores da imagem e troca com uma passagem suave.
+- **Saúde dos discos e da memória:** temperatura, horas ligado, quanto já foi gravado e avisos lidos direto do disco, e os detalhes de cada pente de memória.
+- **Mais programas para atualizar:** a procura usa também a lista oficial do winget.
+- **Bandeja mais leve:** abrir direto na bandeja gasta cerca de um quarto do processador da 6.17 (medido no PC de teste).
+
+Se você vem da 6.16, a 6.17 trouxe também:
 
 - **Abertura mais rápida:** no PC de teste, a janela apareceu em 1,75 segundo, contra 4,38 da 6.16 (medido sem administrador e sem a bandeja; no seu PC o tempo pode ser outro). Cada aba é montada na primeira visita, então essa primeira vez leva um instante a mais.
 - **Quinze temas novos**, 24 no total, separados em grupos na aba Personalizar.

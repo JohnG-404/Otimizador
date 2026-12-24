@@ -28,7 +28,7 @@ body:
     attributes:
       label: Versão do Otimizador
       description: Está em Configurações, no app.
-      placeholder: "6.17.0"
+      placeholder: "6.18.0"
     validations:
       required: true
   - type: input
