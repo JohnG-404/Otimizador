@@ -2,6 +2,13 @@
 
 O que mudou em cada versão publicada do Otimizador, da mais nova para a mais antiga. Os instaladores estão na [página de Releases](https://github.com/JohnG-404/Otimizador/releases).
 
+## [6.19.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.19.0) (24/12/2026)
+
+- Os jogos abertos pelo "Preparar e jogar" rodam com a permissão comum, e não mais como administrador.
+- A lista de jogos e o histórico ficam numa pasta que outros programas comuns não conseguem alterar. O que você já tinha é copiado na primeira abertura.
+- O LauncherAPP nunca é pausado durante o jogo nem atualizado pelo winget: ele se atualiza sozinho.
+- Aplicar um perfil pela linha de comando também instala os programas dele, e `--abrir Formatacao` começa em Depois de formatar.
+
 ## [6.18.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.18.0) (24/12/2026)
 
 - Wallpapers: o tema acompanha as playlists do Wallpaper Engine e deixa escolher o monitor. Com a janela do app fechada ou minimizada, nada disso fica rodando.
