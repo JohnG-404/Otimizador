@@ -2,6 +2,17 @@
 
 O que mudou em cada versão publicada do Otimizador, da mais nova para a mais antiga. Os instaladores estão na [página de Releases](https://github.com/JohnG-404/Otimizador/releases).
 
+## [6.18.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.18.0) (24/12/2026)
+
+- Wallpapers: o tema acompanha as playlists do Wallpaper Engine e deixa escolher o monitor. Com a janela do app fechada ou minimizada, nada disso fica rodando.
+- O tema do wallpaper usa duas cores da imagem, fica claro ou escuro conforme ela e escurece mais as imagens carregadas. Imagem, cores e tom trocam juntos, com uma passagem suave.
+- Ícone da bandeja mais leve: abrir direto na bandeja gasta cerca de um quarto do processador de antes, e o programa ficou 11 MB menor.
+- A procura de atualizações de programas usa também a lista oficial do winget.
+- Saúde dos discos lida direto do disco: temperatura, horas ligado, quanto já foi gravado, setores trocados e avisos do próprio disco. A temperatura entra nos alertas e, se você marcar, no overlay.
+- Memória RAM com mais detalhes: marca, latência da etiqueta, tensão, encaixes livres e quanto está em uso.
+- Correção: disco que não informa desgaste aparecia com "0% da vida útil usada".
+- Correção: erros repetidos em "Por que o PC travou" agora dizem desde quando acontecem.
+
 ## [6.17.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.17.0) (24/12/2026)
 
 - Abertura mais rápida: o app monta só a tela que aparece e lê o sistema depois da janela. No PC de teste, 1,75 segundo contra 4,38 da 6.16, sem administrador e sem a bandeja. Cada aba é montada na primeira visita.
