@@ -86,6 +86,7 @@ Você escolhe entre dois modos:
 - **DLSS, FSR e XeSS:** troca a versão usada por um jogo por outra mais nova que já está no seu PC, com a assinatura conferida e a original guardada para voltar. Jogos com anti-cheat ficam de fora.
 - **Várias lojas:** encontra jogos da Steam, Epic, Riot, Xbox / Microsoft Store, EA, Ubisoft, GOG, Battle.net, Rockstar e Amazon.
 - **Cópia dos saves** dos jogos.
+- **Jogar com o Otimizador:** quem usa o LauncherAPP pode abrir os jogos por ele já com os ajustes. A opção vem desligada, em Configurações.
 - Equilíbrio de processos e economia automática quando você não está usando o PC. Em notebook, o Turbo só liga na tomada.
 
 ### 🖥️ Vídeo e monitores
@@ -98,10 +99,11 @@ Você escolhe entre dois modos:
 - Só aparecem os ajustes que o driver diz que a sua placa aceita.
 
 ### 🧹 Sistema
-- **Limpeza com prévia:** temporários, Lixeira, Windows Update, cache de shaders, navegadores, Steam, Epic e Discord. Pode rodar sozinha todo dia ou toda semana.
+- **Limpeza com prévia:** temporários, Lixeira, Windows Update, cache de shaders, navegadores, Steam, Epic, Discord e outros programas. Pode rodar sozinha todo dia ou toda semana.
+- **Para quem programa:** apaga as sobras do Docker, sem tocar em contêineres, volumes e bancos de dados, e as versões antigas do Android SDK (ou ele inteiro).
 - **Inicialização:** mostra o que abre com o Windows e quanto pesa, e desativa sem apagar nada.
 - **Programas:** cerca de 160 apps para instalar pelo winget, incluindo componentes para jogos (Visual C++, DirectX, .NET), e atualização dos programas instalados, um por um.
-- **Espaço em disco:** tamanho de cada pasta e os maiores arquivos.
+- **Espaço em disco:** tamanho de cada pasta, os maiores arquivos e **o que entrou** desde a última verificação.
 - **Depois de formatar:** um roteiro com o que configurar num Windows novo.
 
 ### 🌐 Rede, hardware e testes
@@ -220,10 +222,10 @@ O instalador ainda não tem certificado de assinatura comercial. Para saber se o
 2. Abra a [página da versão mais recente](https://github.com/JohnG-404/Otimizador/releases/latest) e, em **Assets**, veja o código `sha256:` ao lado do `Otimizador-Setup.exe`.
 3. Os dois códigos têm de ser iguais. Letras maiúsculas ou minúsculas não fazem diferença. Se forem diferentes, não abra o arquivo: baixe de novo por esta página.
 
-SHA-256 do `Otimizador-Setup.exe` da versão **6.19.1**:
+SHA-256 do `Otimizador-Setup.exe` da versão **6.20.0**:
 
 ```text
-1c0c1eaf0c0d5623dbb98f3b57ebadb951783cf787bac8a9ce7b4eca1c49a615
+c860bf685893e94ef4a9650bd8e16eb5a61f7d4f44c5d68b3d1919984404e568
 ```
 
 Cada versão tem um código diferente. Para as outras, vale o que aparece na página da versão.
