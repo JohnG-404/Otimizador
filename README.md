@@ -220,10 +220,10 @@ O instalador ainda não tem certificado de assinatura comercial. Para saber se o
 2. Abra a [página da versão mais recente](https://github.com/JohnG-404/Otimizador/releases/latest) e, em **Assets**, veja o código `sha256:` ao lado do `Otimizador-Setup.exe`.
 3. Os dois códigos têm de ser iguais. Letras maiúsculas ou minúsculas não fazem diferença. Se forem diferentes, não abra o arquivo: baixe de novo por esta página.
 
-SHA-256 do `Otimizador-Setup.exe` da versão **6.19.0**:
+SHA-256 do `Otimizador-Setup.exe` da versão **6.19.1**:
 
 ```text
-fc4b7eede38c2d947d9d98fd78f5fd63566a143a842f45bf1d4f82c221d9453f
+1c0c1eaf0c0d5623dbb98f3b57ebadb951783cf787bac8a9ce7b4eca1c49a615
 ```
 
 Cada versão tem um código diferente. Para as outras, vale o que aparece na página da versão.
@@ -343,6 +343,14 @@ Veja [Relatar um problema](#relatar-um-problema).
 Se for sobre vídeo, o botão **Salvar relatório** da tela Vídeo ajuda. Leia o arquivo antes de anexar: ele lista placas, drivers, monitores e os ajustes, inclusive os de cada jogo.
 
 ## Novidades da versão 6.19
+
+A **6.19.1** é uma correção, recomendada para todos:
+
+- **Segurança:** os arquivos que o Otimizador usa como administrador ficam onde outros programas comuns não conseguem trocá-los. As permissões de quem já tinha o app instalado são ajustadas sozinhas.
+- **Atualização:** a versão nova só entra quando o Otimizador reabre ou fecha. Antes, ela entrava com a janela aberta, e algumas telas davam erro até reabrir. Se isso acontecer ao receber a 6.19.1, feche o app pelo ícone perto do relógio (Sair) e abra de novo.
+- **Desinstalação:** não deixa mais arquivos em Arquivos de Programas.
+
+A 6.19 trouxe:
 
 - **Jogos sem administrador:** o "Preparar e jogar" abre o jogo com a permissão comum, como se você clicasse nele no Windows.
 - **Histórico e jogos protegidos:** os dois ficam numa pasta que outros programas comuns não conseguem alterar. O que você já tinha é copiado na primeira abertura.
