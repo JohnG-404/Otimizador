@@ -2,6 +2,12 @@
 
 O que mudou em cada versão publicada do Otimizador, da mais nova para a mais antiga. Os instaladores estão na [página de Releases](https://github.com/JohnG-404/Otimizador/releases).
 
+## [6.19.1](https://github.com/JohnG-404/Otimizador/releases/tag/v6.19.1) (25/12/2026)
+
+- Segurança: os arquivos que o Otimizador usa como administrador ficam onde outros programas comuns não conseguem trocá-los, e as permissões de quem já tinha o app instalado são ajustadas sozinhas.
+- Correção: a atualização automática trocava o programa com a janela aberta, e as telas ainda não abertas davam erro até reabrir. Agora a versão nova só entra ao reabrir ou fechar.
+- Correção: a desinstalação podia deixar arquivos em Arquivos de Programas.
+
 ## [6.19.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.19.0) (24/12/2026)
 
 - Os jogos abertos pelo "Preparar e jogar" rodam com a permissão comum, e não mais como administrador.
