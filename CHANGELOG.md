@@ -2,6 +2,14 @@
 
 O que mudou em cada versão publicada do Otimizador, da mais nova para a mais antiga. Os instaladores estão na [página de Releases](https://github.com/JohnG-404/Otimizador/releases).
 
+## [6.20.0](https://github.com/JohnG-404/Otimizador/releases/tag/v6.20.0) (25/12/2026)
+
+- Espaço em disco tem a aba "O que entrou": compara com a última verificação e mostra as pastas que cresceram e os arquivos que chegaram, do maior para o menor. A primeira verificação só guarda o ponto de partida.
+- Limpeza do Android SDK: só as versões antigas ou o SDK inteiro.
+- Limpeza das sobras do Docker: apaga o cache de montagem e as imagens sem nome, e compacta o disco do Docker para o Windows receber o espaço. Contêineres, volumes e bancos de dados ficam.
+- Mais caches na Limpeza: CurseForge, Figma, mais um cache da NVIDIA, pacotes do uv e do npm, registros do Arena Breakout: Infinite e da Riot, e instaladores de atualizações já feitas. Nada disso vem marcado.
+- Quem usa o LauncherAPP pode abrir os jogos por ele já com os ajustes do Otimizador. A opção "Atender o LauncherAPP", em Configurações, vem desligada. É a primeira versão com ela.
+
 ## [6.19.1](https://github.com/JohnG-404/Otimizador/releases/tag/v6.19.1) (25/12/2026)
 
 - Segurança: os arquivos que o Otimizador usa como administrador ficam onde outros programas comuns não conseguem trocá-los, e as permissões de quem já tinha o app instalado são ajustadas sozinhas.
